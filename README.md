@@ -1,2 +1,2 @@
 # delta
-first project learning to use github
+first project learning to use github.
